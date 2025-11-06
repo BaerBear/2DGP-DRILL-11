@@ -68,4 +68,5 @@ class Zombie:
             elif self.scale == 1:
                 print("Hitted")
                 self.scale *= 0.5
-                self.y *= 0.5 + 30
+                self.y = self.y * 0.5 + 25
+            return

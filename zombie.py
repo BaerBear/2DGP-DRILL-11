@@ -61,6 +61,7 @@ class Zombie:
         pass
 
     def handle_collision(self, group, other):
+        if group == 'zombie:ball' and not other.stopped:
             if self.scale <= 0.5:
                 game_world.remove_object(self)
             elif self.scale == 1:
